@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6b2fb3,100:8ab4f8&height=240&section=header&text=Audumber%20Bhujang&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Agents%20%E2%9A%96%EF%B8%8F%20%C2%B7%20Data%20Science%20%E2%9A%96%EF%B8%8F%20Python%20%E2%9A%96%EF%B8%8F%20Web%20%26%20Frontend&descAlignY=58&descSize=18&descColor=e0e0e0" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6b2fb3,100:8ab4f8&height=240&section=header&text=Audumber%20Bhujang&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Agents%20%C2%B7%20Data%20Science%20%C2%B7%20Python%20%C2%B7%20Web%20%26%20Frontend&descAlignY=58&descSize=18&descColor=e0e0e0" width="100%"/>
 
-<br/>
+<img src="https://avatars.githubusercontent.com/u/193804224?v=4" width="140" height="140" style="border-radius:50%;" alt="Audumber Bhujang avatar"/>
+
+<br/><br/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=8AB4F8&center=true&vCenter=true&multiline=true&width=720&height=100&lines=Designing+AI+Agents+that+actually+ship+%F0%9F%A4%96;Turning+data+into+decisions+with+Python+%F0%9F%93%8A;Building+frontends+that+feel+alive+%E2%9C%A8;Always+learning.+Always+shipping.+%F0%9F%9A%80" alt="Typing SVG" />
 
@@ -28,14 +30,13 @@ name:        Audumber Bhujang
 role:        AI & Data Science Engineer · Python · Frontend
 focus:       [AI Agents, Data Science, Python Development, Web/Frontend]
 motto:       "Ship small, ship often, learn always."
-build_with:  intent, not noise.
 ```
 
 - 🤖 Designing **AI agents** & intelligent automation that solve real problems end-to-end
 - 📊 Exploring **Data Science / ML** with Python — from notebooks to deployable APIs
 - 🌐 Crafting **frontends** with React, TypeScript, Vite & Framer Motion
-- 🔐 Building **security & SOC-style tooling** on the side — defense as a first-class concern
-- 🚀 Shipping new projects every month — *currently 17+ repos and counting*
+- 🔐 Building **security & SOC-style tooling** on the side
+- 🚀 Shipping new projects every month — *17+ repos and counting*
 
 <br/>
 
@@ -79,7 +80,7 @@ build_with:  intent, not noise.
 | # | Project | What it does | Tech |
 |:-:|:--------|:-------------|:-----|
 | 🌿 | [**IntelliPlant**](https://github.com/Audumber-11/intelliplant) | AI-powered industrial safety intelligence platform | Python · AI/ML |
-| 📄 | [**AI Resume Screener**](https://github.com/Audumber-11/ai-resume-screener) | Upload a PDF resume + JD → match score, skill gaps, AI suggestions | FastAPI · spaCy · scikit-learn · Claude |
+| 📄 | [**AI Resume Screener**](https://github.com/Audumber-11/ai-resume-screener) | Upload a PDF resume + JD → match score, skill gaps, AI suggestions | FastAPI · spaCy · scikit-learn |
 | 🛡️ | [**Guard Scanner AI**](https://github.com/Audumber-11/guard-scanner-ai) | Full-stack security vuln scanner & dashboard — headers, ports, SSL/TLS | FastAPI · React (TS) |
 | 🏙️ | [**CityLens AI**](https://github.com/Audumber-11/citylens-AI) | Landmark recognition & city discovery app | TypeScript |
 | 🎓 | [**CollegeBot AI**](https://github.com/Audumber-11/collegebot-ai) | AI-powered college FAQ chatbot | Flask · LLM |
@@ -104,12 +105,12 @@ build_with:  intent, not noise.
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Audumber-11&show_icons=true&hide_border=true&bg_color=1a1b27&title_color=8ab4f8&icon_color=c77dff&text_color=e0e0e0" height="180" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Audumber-11&hide_border=true&background=1a1b27&ring=8ab4f8&fire=c77dff&currStreakLabel=8ab4f8&sideLabels=e0e0e0&dates=7d7d7d" height="180" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Audumber-11&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Audumber-11&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Audumber-11&layout=compact&hide_border=true&bg_color=1a1b27&title_color=8ab4f8&text_color=e0e0e0" height="180" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Audumber-11&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
 </p>
 
 <br/>
@@ -117,7 +118,7 @@ build_with:  intent, not noise.
 ### 🗓️ Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Audumber-11&bg_color=1a1b27&color=8ab4f8&line=c77dff&point=ffffff&area=true&area_color=6b2fb3&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Audumber-11&theme=tokyo-night&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution Graph" />
 </p>
 
 <br/>
@@ -163,16 +164,6 @@ build_with:  intent, not noise.
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Audumber-11&style=for-the-badge&color=8AB4F8&label=PROFILE+VIEWS" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Audumber-11?style=for-the-badge&color=8AB4F8&labelColor=1a1b27" alt="Followers" />
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6b2fb3,100:8ab4f8&height=120&section=footer" width="100%"/>
-
-<div align="center">
-
-<sub>✨ Designed & engineered by <a href="https://github.com/Audumber-11">Audumber Bhujang</a> · Theme: <b>Twilight Violet</b></sub>
-
 </div>
 
 <br/>
