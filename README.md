@@ -25,12 +25,16 @@
 
 ## 👋 About Me
 
-```yaml
-name:        Audumber Bhujang
-role:        AI & Data Science Engineer · Python · Frontend
-focus:       [AI Agents, Data Science, Python Development, Web/Frontend]
-motto:       "Ship small, ship often, learn always."
-```
+<div align="center">
+
+| | |
+|---|---|
+| **Name** | Audumber Bhujang |
+| **Role** | AI & Data Science Engineer · Python · Frontend |
+| **Focus** | AI Agents · Data Science · Python Development · Web/Frontend |
+| **Motto** | *"Ship small, ship often, learn always."* |
+
+</div>
 
 - 🤖 Designing **AI agents** & intelligent automation that solve real problems end-to-end
 - 📊 Exploring **Data Science / ML** with Python — from notebooks to deployable APIs
@@ -109,8 +113,12 @@ motto:       "Ship small, ship often, learn always."
   <img src="https://streak-stats.demolab.com?user=Audumber-11&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak" />
 </p>
 
+<br/>
+
+### 🧩 Top Languages
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Audumber-11&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Audumber-11&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
 </p>
 
 <br/>
@@ -164,6 +172,16 @@ motto:       "Ship small, ship often, learn always."
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Audumber-11&style=for-the-badge&color=8AB4F8&label=PROFILE+VIEWS" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Audumber-11?style=for-the-badge&color=8AB4F8&labelColor=1a1b27" alt="Followers" />
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6b2fb3,100:8ab4f8&height=120&section=footer" width="100%"/>
+
+<div align="center">
+
+<sub>✨ Designed & engineered by <a href="https://github.com/Audumber-11">Audumber Bhujang</a> · Theme: <b>Twilight Violet</b></sub>
+
 </div>
 
 <br/>
