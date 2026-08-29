@@ -183,13 +183,3 @@
 <sub>✨ Designed & engineered by <a href="https://github.com/Audumber-11">Audumber Bhujang</a> · Theme: <b>Twilight Violet</b></sub>
 
 </div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6b2fb3,100:8ab4f8&height=120&section=footer" width="100%"/>
-
-<div align="center">
-
-<sub>✨ Designed & engineered by <a href="https://github.com/Audumber-11">Audumber Bhujang</a> · Theme: <b>Twilight Violet</b></sub>
-
-</div>
