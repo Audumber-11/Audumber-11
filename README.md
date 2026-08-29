@@ -1,122 +1,163 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Audumber%20Bhujang&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Agents%20•%20Data%20Science%20•%20Python%20•%20Web%20Dev&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,20&height=240&section=header&text=Audumber%20Bhujang&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Agents%20%E2%9A%96%EF%B8%8F%20%C2%B7%20Data%20Science%20%E2%9A%96%EF%B8%8F%20Python%20%E2%9A%96%EF%B8%8F%20Web%20%26%20Frontend&descAlignY=58&descSize=18&descColor=e0e0e0" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=C77DFF&center=true&vCenter=true&width=650&lines=Building+AI+Agents+%F0%9F%A4%96;Exploring+Data+Science+with+Python+%F0%9F%90%8D;Crafting+Web+%26+Frontend+Experiences+%F0%9F%8C%90;Always+Learning%2C+Always+Shipping+%E2%9C%A8" alt="Typing SVG" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=8AB4F8&center=true&vCenter=true&multiline=true&width=720&height=100&lines=Designing+AI+Agents+that+actually+ship+%F0%9F%A4%96;Turning+data+into+decisions+with+Python+%F0%9F%93%8A;Building+frontends+that+feel+alive+%E2%9C%A8;Always+learning.+Always+shipping.+%F0%9F%9A%80" alt="Typing SVG" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/audumber-bhujang" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:audumberbhujang8999@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://audumber-portfolio-nu.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://github.com/Audumber-11"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%25" width="100%"/>
+<br/>
 
-### 🌸 About Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,2,20&height=2&width=100%25" width="100%"/>
+
+<br/>
+
+## 👋 About Me
 
 ```yaml
-name: Audumber Bhujang
-focus: [AI Agents, Data Science, Python Development, Web & Frontend Development]
-currently_building: AI-powered tools, agents, and full-stack products
-philosophy: "Ship small, ship often, learn always."
+name:        Audumber Bhujang
+role:        AI & Data Science Engineer · Python · Frontend
+focus:       [AI Agents, Data Science, Python Development, Web/Frontend]
+motto:       "Ship small, ship often, learn always."
+build_with:  intent, not noise.
 ```
 
-- 🤖 Building **AI Agents** & intelligent automation tools
-- 📊 Exploring **Data Science / ML** with Python
-- 🌐 Crafting **web apps & frontends** with React, TypeScript, Vite
-- 🔐 Also enjoy security & SOC-style tooling on the side
-- 🚀 Shipping new projects consistently — check them out below!
+- 🤖 Designing **AI agents** & intelligent automation that solve real problems end-to-end
+- 📊 Exploring **Data Science / ML** with Python — from notebooks to deployable APIs
+- 🌐 Crafting **frontends** with React, TypeScript, Vite & Framer Motion
+- 🔐 Building **security & SOC-style tooling** on the side — defense as a first-class concern
+- 🚀 Shipping new projects every month — *currently 17+ repos and counting*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%25" width="100%"/>
+<br/>
 
-### 🛠️ Tech Stack
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,2,20&height=2&width=100%25" width="100%"/>
+
+<br/>
+
+## 🛠️ Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=000" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/spaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%25" width="100%"/>
+<br/>
 
-### 🚀 Featured Projects
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,2,20&height=2&width=100%25" width="100%"/>
 
-| Project | Description | Tech |
-|---|---|---|
-| 🌿 [IntelliPlant](https://github.com/Audumber-11/intelliplant) | AI-Powered Industrial Safety Intelligence Platform | Python |
-| 📄 [AI Resume Screener](https://github.com/Audumber-11/ai-resume-screener) | NLP-powered resume screener — upload a resume + JD, get match score, skill gaps & AI suggestions | FastAPI, spaCy, scikit-learn |
-| 🛡️ [Guard Scanner AI](https://github.com/Audumber-11/guard-scanner-ai) | Full-stack security vulnerability scanner & dashboard — header analysis, port scanning, SSL/TLS checks | FastAPI, React (TS) |
-| 🏙️ [CityLens AI](https://github.com/Audumber-11/citylens-AI) | Landmark recognition and city discovery app | TypeScript |
-| 🎓 [CollegeBot AI](https://github.com/Audumber-11/collegebot-ai) | AI-powered College FAQ chatbot | Flask, MiniMax AI |
-| 🏠 [House Price API](https://github.com/Audumber-11/house-price-api) | ML API for predicting house prices | Python |
-| 🕵️ [SOC Triage Env](https://github.com/Audumber-11/soc-triage-env) | SOC Alert Triage Environment — built for the OpenEnv Hackathon | Python |
-| 🐛 [SQL Debug Env](https://github.com/Audumber-11/sql-debug-env) | Environment for debugging and testing SQL queries | Python, SQL |
-| 🍯 [Scam Honey API](https://github.com/Audumber-11/scam-honey-api) | Scam/fraud detection API tooling | Python |
-| 🏫 [JSPM JSCOE Portal](https://github.com/Audumber-11/jspm-jscoe-portal) | Responsive college student portal website | HTML |
-| ✨ [Portfolio v2](https://github.com/Audumber-11/audumber-portfolio1) | Cinematic dark portfolio site | React, Vite, TS, Framer Motion |
-| 💼 [Portfolio v1](https://github.com/Audumber-11/audumber-portfolio) | Personal portfolio website | TypeScript |
+<br/>
 
-> 💡 A few more (FlowMind, Vibe Coding Platform, and others) are currently private — ping me if you'd like a walkthrough!
+## 🚀 Featured Projects
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%25" width="100%"/>
+> Hand-picked, public repos — strongest signal across AI, Data Science, Python, and Frontend.
 
-### 📊 GitHub Stats
+<br/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Audumber-11&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Audumber-11&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165"/>
-</p>
+| # | Project | What it does | Tech |
+|:-:|:--------|:-------------|:-----|
+| 🌿 | [**IntelliPlant**](https://github.com/Audumber-11/intelliplant) | AI-powered industrial safety intelligence platform | Python · AI/ML |
+| 📄 | [**AI Resume Screener**](https://github.com/Audumber-11/ai-resume-screener) | Upload a PDF resume + JD → match score, skill gaps, AI suggestions | FastAPI · spaCy · scikit-learn · Claude |
+| 🛡️ | [**Guard Scanner AI**](https://github.com/Audumber-11/guard-scanner-ai) | Full-stack security vuln scanner & dashboard — headers, ports, SSL/TLS | FastAPI · React (TS) |
+| 🏙️ | [**CityLens AI**](https://github.com/Audumber-11/citylens-AI) | Landmark recognition & city discovery app | TypeScript |
+| 🎓 | [**CollegeBot AI**](https://github.com/Audumber-11/collegebot-ai) | AI-powered college FAQ chatbot | Flask · LLM |
+| 🏠 | [**House Price API**](https://github.com/Audumber-11/house-price-api) | ML API for predicting house prices | Python · ML |
+| 🕵️ | [**SOC Triage Env**](https://github.com/Audumber-11/soc-triage-env) | SOC alert triage environment — *OpenEnv Hackathon* | Python |
+| 🐛 | [**SQL Debug Env**](https://github.com/Audumber-11/sql-debug-env) | Environment for debugging & testing SQL queries | Python · SQL |
+| 🍯 | [**Scam Honey API**](https://github.com/Audumber-11/scam-honey-api) | Scam / fraud detection API tooling | Python |
+| 🏫 | [**JSPM JSCOE Portal**](https://github.com/Audumber-11/jspm-jscoe-portal) | Responsive student portal — production-grade college website | HTML · Bootstrap 5 |
+| ✨ | [**Portfolio v2**](https://github.com/Audumber-11/audumber-portfolio1) | Cinematic dark portfolio site | React · Vite · TS · Framer Motion |
+| 💼 | [**Portfolio v1**](https://github.com/Audumber-11/audumber-portfolio) | Personal portfolio website | TypeScript |
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Audumber-11&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Audumber-11&theme=tokyo-night&hide_border=true" alt="Contribution Graph"/>
-</p>
+> 💡 *A few more projects (FlowMind, Vibe Coding Platform, others) live in private repos — happy to walk through them on request.*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%25" width="100%"/>
+<br/>
 
-### 🌐 Connect With Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,2,20&height=2&width=100%25" width="100%"/>
+
+<br/>
+
+## 📊 GitHub Analytics
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/audumber-bhujang" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:audumberbhujang8999@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://audumber-portfolio-nu.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
+  <img src="https://streak-stats.demolab.com?user=Audumber-11&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak" />
 </p>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,2,20&height=2&width=100%25" width="100%"/>
+
+<br/>
+
+## 🌐 Connect With Me
 
 <div align="center">
 
-📧 **Email:** audumberbhujang8999@gmail.com
-🔗 **LinkedIn:** [linkedin.com/in/audumber-bhujang](https://www.linkedin.com/in/audumber-bhujang)
-🌐 **Portfolio:** [audumber-portfolio-nu.vercel.app](https://audumber-portfolio-nu.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/audumber-bhujang)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:audumberbhujang8999@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://audumber-portfolio-nu.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Audumber-11)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=3&width=100%25" width="100%"/>
+<br/>
 
-### 🎯 A Bit More
+> ✉️ **Direct:** [audumberbhujang8999@gmail.com](mailto:audumberbhujang8999@gmail.com)
+> 🔗 **LinkedIn:** [linkedin.com/in/audumber-bhujang](https://www.linkedin.com/in/audumber-bhujang)
+> 🌐 **Portfolio:** [audumber-portfolio-nu.vercel.app](https://audumber-portfolio-nu.vercel.app/)
 
-🌱 **Currently Learning:** AI Agents, Advanced ML, Modern Frontend Architecture
-💬 **Ask me about:** Python, AI Agents, Data Science, React/TypeScript
-⚡ **Fun Fact:** I love turning rough ideas into working, deployable AI-powered products.
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,2,20&height=2&width=100%25" width="100%"/>
+
+<br/>
+
+## 🎯 The Quick Version
+
+```diff
++ 🌱 Currently Learning : AI agents, advanced ML, modern frontend architecture
++ 💬 Ask me about      : Python · AI Agents · Data Science · React/TypeScript
++ ⚡ Fun fact          : I turn rough ideas into shipped, deployable AI products
++ 🎯 Open to           : internships, junior AI/ML & frontend roles, collabs
+```
+
+<br/>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=Audumber-11&style=for-the-badge&color=blueviolet" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Audumber-11&style=for-the-badge&color=8AB4F8&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Audumber-11?style=for-the-badge&color=8AB4F8&labelColor=0D1117" alt="Followers" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,2,20&height=120&section=footer" width="100%"/>
+
+<div align="center">
+
+<sub>✨ Designed & engineered by <a href="https://github.com/Audumber-11">Audumber Bhujang</a> · Theme: <b>Tokyo Night</b></sub>
+
+</div>
